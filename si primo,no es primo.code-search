@@ -1,0 +1,24 @@
+# Query: 
+# ContextLines: 1
+
+#include <stdio.h>
+
+int main(void) {
+    int n, j = 0;
+
+    scanf("%d", &n);
+
+    for (int i = 1; i <= n; i++) {
+        if (n % i == 0) {
+            j++;
+        }
+    }
+
+    if (j < 3) {
+        printf("El numero es primo\n");
+    } else {
+        printf("El numero no es primo\n");
+    }
+
+    return 0;
+}
